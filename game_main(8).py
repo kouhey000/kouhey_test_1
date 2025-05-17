@@ -137,7 +137,7 @@ class Game:
                 self.level += 1
                 self.score = 0
                 self.start_time = pygame.time.get_ticks()
-
+                print('g')
                 #レベルに応じてターゲットを追加(最大5つまで)
                 if self.level <= len(self.color_list):
                     new_color = self.color_list[self.level - 1]
